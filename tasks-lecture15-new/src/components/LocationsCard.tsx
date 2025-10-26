@@ -19,6 +19,6 @@ const LocationsCard = ({ id, name, type, dimension, children }: LocationsCardPro
 
         </div>
     )
-    )
-    
 }
+
+export default LocationsCard;
