@@ -30,6 +30,10 @@ function App() {
             }
           ></Route>
 
+          <Route path='/locations'
+          
+          ></Route>
+
 
 
 
