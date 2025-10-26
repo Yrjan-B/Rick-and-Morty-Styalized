@@ -2,6 +2,7 @@ import { BrowserRouter, Route, Routes, Link } from 'react-router-dom';
 import './App.css'
 import HomePage from './pages/HomePage';
 import imageNav from './assets/reactLogo.svg'
+import LocationsPage from './pages/LocationsPage';
 
 function App() {
 
@@ -31,10 +32,10 @@ function App() {
           ></Route>
 
           <Route path='/locations'
-          
+            element={
+              <LocationsPage></LocationsPage>
+            }
           ></Route>
-
-
 
 
         </Routes>

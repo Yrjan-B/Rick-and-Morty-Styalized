@@ -8,9 +8,9 @@ const LocationsCard = ({ id, name, type, dimension, children }: LocationsCardPro
 
     return (
         <div className="bg-gray-100 m-1 h-30 rounded-2xl hover:bg-gray-600 hover:text-white flex flex-row">
-            <div className="flex flex-col m-2 text-center justify-center">
+            <div className="flex flex-col m-2 justify-center">
                 <p className="font-bold">Id {id}: {name}</p>
-                <p className=" font-bold">
+                <p className=" text-amber-600">
                     Type: {type};
                 </p>
                 <p className=" font-light italic">Dimension: {dimension}</p>
