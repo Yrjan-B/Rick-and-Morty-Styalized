@@ -15,7 +15,7 @@ function App() {
           </div>
 
           <div className='space-x-3 '>
-            <Link to={"/home"} className=' text-white hover:bg-white hover:text-black rounded-xl font-bold p-2'> Home </Link>
+            <Link to={"/"} className=' text-white hover:bg-white hover:text-black rounded-xl font-bold p-2'> Home </Link>
             <Link to={"/locations"} className='  text-white hover:bg-white hover:text-black rounded-xl font-bold p-2'>Locations</Link>
             <Link to={"/aboutUs"} className=' text-white hover:bg-white hover:text-black rounded-xl font-bold p-2 mr-10'> About us </Link>
           </div>
@@ -24,7 +24,7 @@ function App() {
 
         <Routes>
 
-          <Route path='/home'
+          <Route path='/'
             element={
               <HomePage></HomePage>
             }
